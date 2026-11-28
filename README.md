@@ -23,6 +23,8 @@ the leading bytes for most formats, the trailing bytes for Parquet (whose schema
 is in a footer), and a bounded handful of reads wherever the pointers lead for
 TIFF, HDF5, CZI, LIF and ND2 (whose metadata sits behind internal offsets).
 
+## Quickstart
+
 ```python
 from scigantic_headers import decode_file
 hdr = decode_file("session/frame.mrc")
